@@ -2,9 +2,13 @@
 
 **Cybersecurity & Ethical Hacking Internship | Batch B084**
 
+
 **Client:** Mediroza General Hospital
+
 **Project Type:** Black-Box Penetration Testing & Vulnerability Assessment
+
 **Duration:** 5 Days
+
 **Engagement Type:** Authorized Training Exercise
 
 ---
